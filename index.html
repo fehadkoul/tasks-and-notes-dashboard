@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Tasks & Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top-controls">
+<button id="wallpaper-btn"> Wallpaper</button>
+<input type="file" id="wallpaper-input" accept="image/*" hidden>
+<button id="remove-wallpaper-btn">Remove wallpaper</button>
+<button id="light-btn">Light</button>
+<button id="dark-btn">Dark</button>
+</div>
+<header class="main-header">
+<div class="spider-icon"></div>
+<h1>Tasks &amp; Notes</h1>
+
+</header>
+<main class="board">
+<section class="column" id="task-col">
+
+<h2>Tasks</h2>
+<div class="input-box">
+<input type="text" id="task-input" placeholder="Write  tasks">
+<button id="add-task-btn">Add</button>
+</div>
+<ul id="task-list"></ul>
+</section>
+
+
+<div class="divider"></div>
+<section class="column" id="notes-col">
+<h2>Notes</h2>
+ <div class="input-box">
+<input type="text" id="note-input" placeholder=" Write  note">
+<button id="add-note-btn">  Add</button>
+ </div>
+
+<ul id="note-list"></ul>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
